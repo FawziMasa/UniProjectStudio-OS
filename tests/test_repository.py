@@ -52,9 +52,27 @@ class RepositoryTests(unittest.TestCase):
         self.git("add", "PROJECT_STATUS.md")
         self.check("PROJECT_STATUS.md")
 
+    def test_staged_content_even_if_worktree_changed(self):
+        path = self.repo / "public.md"
+        for sample in ("ghp_" + "x" * 36, "-----BEGIN " + "PRIVATE KEY-----",
+                       "mysql://" + "synthetic:fixture@localhost",
+                       "# INTERNAL MASTER " + "ENGINEERING BLUEPRINT"):
+            with self.subTest(marker=sample[:3]):
+                path.write_text(sample)
+                self.git("add", "public.md")
+                path.write_text("clean working copy")
+                result = subprocess.run(
+                    [sys.executable, ROOT / "scripts/check_repository.py"],
+                    cwd=self.repo, text=True, capture_output=True,
+                )
+                self.assertEqual(result.returncode, 1)
+                self.assertIn("public.md", result.stderr)
+                self.assertNotIn(sample, result.stdout + result.stderr)
+
     def test_forced_additions(self):
         for path in (".env.local", "records.sqlite3-wal", "client.key",
-                     "confidential/notes with spaces.md"):
+                     "confidential/notes with spaces.md", "backups/data.sql",
+                     "local-export.csv", "internal/plan.md", "AUTH.env"):
             with self.subTest(path=path):
                 file = self.repo / path
                 file.parent.mkdir(exist_ok=True)

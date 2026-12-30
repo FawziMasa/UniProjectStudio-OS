@@ -25,3 +25,37 @@ confidential/
 .DS_Store
 __pycache__/
 *.pyc
+
+# Local builds, tool caches and test output
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+*.tsbuildinfo
+*.log
+.vscode/
+.idea/
+
+# Exports, local config, uploaded data and internal sources
+*.env
+*.kdbx
+*.sql
+*.sql.*
+*.zip
+*.7z
+*.tar
+*.tar.*
+*.pdf
+*.xlsx
+*.csv
+*.p8
+*.ovpn
+*.ini
+*ENGINEERING_BLUEPRINT*
+*MASTER_ENGINEERING*
+*UPS_OS_Master*
+*UPS-DOC-*
+backups/
+internal/
+uploads/

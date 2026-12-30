@@ -31,6 +31,22 @@ def check():
     for path in blocked.split(b"\0"):
         if path:
             errors.append(f"Remove ignored file from the index: {os.fsdecode(path)!r}")
+    # Only collect matching filenames. Never print secret values to CI logs.
+    indicators = (
+        r"-----BEGIN ([A-Z0-9 ]+ )?PRIVATE KEY-----|"
+        r"(gh[pousr]_|github_pat_|npm_)[a-zA-Z0-9_]{30,}|"
+        r"(mysql|postgres(ql)?)://[^/[:space:]]+:[^/[:space:]]+@|"
+        r"^# .*MASTER ENGINEERING BLUEPRINT|^# UPS-DOC-[0-9]{2} "
+    )
+    result = subprocess.run(
+        ["git", "grep", "--cached", "-IlziE", "-e", indicators, "--"],
+        stdout=subprocess.PIPE,
+    )
+    if result.returncode not in (0, 1):
+        result.check_returncode()
+    for path in result.stdout.split(b"\0"):
+        if path:
+            errors.append(f"Review sensitive staged content in {os.fsdecode(path)!r}")
     return errors
 
 
