@@ -16,5 +16,6 @@ export default defineConfig({
     command: "npm run preview -w frontend",
     url,
     reuseExistingServer: false,
+    gracefulShutdown: { signal: "SIGTERM", timeout: 5000 },
   },
 });

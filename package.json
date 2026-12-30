@@ -20,7 +20,8 @@
     "test:api": "node --experimental-vm-modules node_modules/jest/bin/jest.js --runInBand tests/health.test.cjs",
     "test:web": "playwright test",
     "test:tools": "npm run check -w database",
-    "verify": "npm run format:check && npm run lint && npm run typecheck && npm run build && npm run test:tools && npm run test:api && npm run test:web"
+    "verify": "npm run check:tools && npm run format:check && npm run lint && npm run typecheck && npm run build && npm run test:tools && npm run test:api && npm run test:web",
+    "check:tools": "node scripts/check-toolchain.mjs"
   },
   "devDependencies": {
     "@playwright/test": "1.66.1",
