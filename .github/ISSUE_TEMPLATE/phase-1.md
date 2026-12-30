@@ -1,17 +1,18 @@
 ---
-name: Phase 1 engineering ticket
-about: Track one verified Phase 1 requirement through acceptance
-title: "[Phase 1] "
+name: Phase 1 engineering follow-up
+about: Track a verified gap under an existing milestone
+title: "[P1-MNN] "
 ---
 
-<!-- Select the Phase 1 milestone. Use a public-safe requirement identifier. Do not paste private documents or data. -->
-## Requirement and expected behavior
+<!-- Check the register first. Use only public-safe technical summaries. -->
+## Objective, requirement and test IDs
 
-## Dependencies
-<!-- Link blocking issues or write "None". -->
+## Parent ticket, dependencies and affected files
 
 ## Acceptance checks
-- [ ] Describe a reproducible check and its expected result.
+- [ ] Specify a reproducible check and expected outcome.
 
-## Verification
-<!-- Link the PR, commit and test results before closing. Distinguish unrun checks. -->
+## Evidence
+<!-- Link PR, revision, command, execution environment, result and unrun checks. -->
+
+## Privacy review, risks, approval owner and next action

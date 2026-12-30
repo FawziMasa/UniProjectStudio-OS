@@ -16,7 +16,7 @@ class RepositoryTests(unittest.TestCase):
         self.repo = Path(temp.name)
         self.git("init", "-q")
         for name in ("LICENSE", ".gitignore", "README.md", "AGENTS.md",
-                     "PROJECT_STATUS.md", "ROADMAP.md", "CHANGELOG.md"):
+                     "PROJECT_STATUS.md", "ROADMAP.md", "CHANGELOG.md", "CONTRIBUTING.md"):
             (self.repo / name).write_bytes((ROOT / name).read_bytes())
         self.git("add", ".")
 

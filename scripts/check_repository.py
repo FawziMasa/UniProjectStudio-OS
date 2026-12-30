@@ -7,7 +7,7 @@ import tempfile
 
 # Original LICENSE blob from bbf2077.
 MIT_LICENSE = b"3d0baf88ab9812fe4c7378a753d05626e7b4620d"
-REQUIRED = ("README.md", "AGENTS.md", "PROJECT_STATUS.md", "ROADMAP.md", "CHANGELOG.md")
+REQUIRED = ("README.md", "AGENTS.md", "PROJECT_STATUS.md", "ROADMAP.md", "CHANGELOG.md", "CONTRIBUTING.md")
 
 
 def git(*args):

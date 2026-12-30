@@ -1,11 +1,16 @@
 # Project status
 
-**Phase 1 scope is blocked by [issue #1](https://github.com/FawziMasa/UniProjectStudio-OS/issues/1).**
+**Phase 1 in review. Phase 2 is blocked and has no implementation authorization.**
 
-At `bbf2077`, the public main branch contained only the MIT license. No baseline or Phase 1 ticket definitions were available in the checkout, linked projects, releases or issues at intake.
+The engineering reference is UPS-MEB-001 revision 1.0 with Architecture Baseline v1.3. It supersedes the initial missing-document status in [issue #1](https://github.com/FawziMasa/UniProjectStudio-OS/issues/1). The complete internal reference remains outside Git. The owner confirmed joint MIT publication clearance limited to the Phase 1 scaffolds. No wider rights or release approval is inferred.
 
-The foundation branch adds contribution instructions, local checks and a CI workflow. Python is used for repository tooling only. Application technologies and build commands remain undecided pending Architecture Baseline v1.3.
+## Current work
 
-## Next step
+- [PR #2](https://github.com/FawziMasa/UniProjectStudio-OS/pull/2) contains the proposed foundation for review. Merge and technical signoff remain pending.
+- [All 20 tickets](docs/phase-1.md) are mapped to the [roadmap](ROADMAP.md), source references, next actions and the [evidence log](docs/evidence.md).
+- The Linux workspace passed local repository, dependency, build, HTTP and Chromium smoke checks. Hosted CI must be verified separately. No business feature, production data, user account, schema or deployment was created.
+- Windows hardware, storage, existing MySQL and network evidence is unavailable. The read-only checklist is private. No host access or change was attempted.
 
-Review the baseline and Phase 1 scope through an authorized source. Track the 20 engineering tickets in the [milestone](https://github.com/FawziMasa/UniProjectStudio-OS/milestone/1) and link them from the [roadmap](ROADMAP.md). The planning blocker is separate from those tickets.
+## Outstanding decisions
+
+The technical owner must review the compatibility matrix, workspace boundaries, survey results, proposed isolation, CI and recovery plan. Business, compliance and later publication decisions remain private and unresolved where applicable. See the [exit review](docs/readiness.md). No unverified item has been accepted or deferred by default.
