@@ -2,6 +2,8 @@
 
 [Phase 1 is accepted with documented deferrals](docs/phase-1-closeout.md) and supplies a development workspace, a loopback NestJS liveness check and a static React rendering check. The Prisma configuration has no data source. There is no sign-in, business workflow, offline client or deployed service.
 
+The Phase 2 persistence implementation is maintained in a private source package. [Its sanitized development report](docs/phase-2-development-report.md) records verified scope and outstanding acceptance gates.
+
 ## Run the checks
 
 Use Git, Python 3.10+, Node.js 24.22.3 and npm 11.19.1 from the repository root. No credentials, environment file or database are needed. The first run downloads packages, Prisma tooling and a Chromium test browser.

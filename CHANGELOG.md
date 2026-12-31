@@ -48,3 +48,9 @@ No application release or deployment is recorded. Phase 1 foundation acceptance 
 - Created a dedicated disposable MySQL dev/test validation instance with private credentials, separate schemas and scoped identities. Passed 28 isolation, privilege, restart and cleanup checks.
 - Retained the stopped task-owned instance and its data for later revalidation; added no product tables or production configuration.
 - Recorded target setup as blocked by #23. No existing Windows database or service was changed, and no later step was started.
+
+## Phase 2 · remaining development
+
+- Implemented the private 51-model persistence foundation, baseline migration, synthetic fixtures and technical decision register. Public main retains sanitized reports under the current publication boundary.
+- Passed 35 database tests, repeated migration/status/drift checks, generated-client type checking, strict TLS workflow checks and a synthetic isolated recovery rehearsal.
+- Preserved final Windows readiness, source publication and technical acceptance gates. No Phase 3 service, existing Windows database change or production deployment was performed.

@@ -4,6 +4,8 @@
 
 The owner requested step 2 after the source review in #24. This step created and tested a separate cloud dev/test validation instance. The intended Windows setup still depends on #23. No P2-M03 or later implementation was performed.
 
+The empty-schema and account state described below is the historical step-2 result. The task-owned instance was subsequently upgraded with the [Phase 2 persistence implementation](phase-2-development-report.md).
+
 ## Delivered validation target
 
 - Official MySQL 8.4 LTS, observed server version 8.4.13. Image pinned to `mysql@sha256:40cbe63f35f4ebcf8261d4bf3eceabce8a7d0043fef38b36315206a0c91a60ea` after registry pull.

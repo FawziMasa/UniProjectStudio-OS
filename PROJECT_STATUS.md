@@ -1,6 +1,6 @@
 # Project status
 
-**Phase 1 accepted with deferrals. Phase 2 authorized one step at a time; P2-M02 cloud validation passed, target setup blocked.**
+**Phase 1 accepted with deferrals. Phase 2 cloud persistence work implemented and verified; target setup and final acceptance remain open.**
 
 The engineering reference is UPS-MEB-001 revision 1.0 with Architecture Baseline v1.3. It supersedes the initial missing-document status in [issue #1](https://github.com/FawziMasa/UniProjectStudio-OS/issues/1). The complete internal reference remains outside Git. The owner confirmed joint MIT publication clearance limited to the Phase 1 scaffolds. No wider rights or release approval is inferred.
 
@@ -13,7 +13,7 @@ The engineering reference is UPS-MEB-001 revision 1.0 with Architecture Baseline
 
 ## Carryover and phase boundary
 
-The owner accepted the delivered foundation and the disclosed deferrals. See the [closeout record](docs/phase-1-closeout.md). P1-M05–08 closed as unrun deferrals; subsequent partial evidence is tracked in [follow-up #23](https://github.com/FawziMasa/UniProjectStudio-OS/issues/23), together with target tool validation, final isolation selection and recovery evidence. Acceptance does not establish environmental readiness. Business, compliance and later publication decisions remain private and unresolved where applicable. Phase 2 now has incremental owner authorization. The current step stops after isolated database setup; phases 3–11 remain unauthorized.
+The owner accepted the delivered foundation and the disclosed deferrals. See the [closeout record](docs/phase-1-closeout.md). P1-M05–08 closed as unrun deferrals; subsequent partial evidence is tracked in [follow-up #23](https://github.com/FawziMasa/UniProjectStudio-OS/issues/23), together with target tool validation, final isolation selection and recovery evidence. Acceptance does not establish environmental readiness. Business, compliance and later publication decisions remain private and unresolved where applicable. The owner now authorizes all remaining Phase 2 work. Cloud persistence results are recorded below; phases 3–11 remain unauthorized.
 
 ## Phase 2 · current step
 
@@ -21,4 +21,8 @@ The owner accepted the delivered foundation and the disclosed deferrals. See the
 
 ## P2-M02 · current scope
 
-[Issue #25](https://github.com/FawziMasa/UniProjectStudio-OS/issues/25) records the [isolated cloud validation](docs/phase-2-step-2.md). A dedicated MySQL instance, two empty environment schemas and four scoped identities passed 28 checks. Credentials remain private. The instance was stopped after fixture cleanup with its volume retained. The intended Windows database is untouched. P2-M02 target acceptance remains open; P2-M03 and later work have not started.
+[Issue #25](https://github.com/FawziMasa/UniProjectStudio-OS/issues/25) records the [isolated cloud validation](docs/phase-2-step-2.md). A dedicated MySQL instance, two empty environment schemas and four scoped identities passed 28 checks. Credentials remain private. The instance was stopped after fixture cleanup with its volume retained. The intended Windows database is untouched. P2-M02 target acceptance remains open. This is the historical step-2 result; subsequent persistence work is recorded below.
+
+## Remaining Phase 2 development
+
+[The development report](docs/phase-2-development-report.md) links all 10 work packages. The private implementation includes all 51 proposed models, a baseline migration, synthetic fixtures, 35 database tests, strict transport checks and an isolated recovery rehearsal. Main contains sanitized results and status, with detailed source kept private under the publication boundary. #25 and #33 retain target and final-review gates. No Phase 3 service or production implementation was started.
