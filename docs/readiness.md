@@ -1,6 +1,6 @@
 # Phase 1 exit review
 
-**Phase 1 accepted with deferrals. Phase 2 readiness remains conditional.** The owner accepted closeout on 2026-12-31. [The closeout record](phase-1-closeout.md) documents the interpretation, evidence and impact. [Follow-up #23](https://github.com/FawziMasa/UniProjectStudio-OS/issues/23) tracks the outstanding environmental work. The owner has authorized Phase 2 execution one step at a time. P2-M01 source review does not require target access; these prerequisites still gate dependent setup. See [step 1](phase-2-step-1.md).
+**Phase 1 accepted with deferrals. Phase 2 readiness remains conditional.** The owner accepted closeout on 2026-12-31. [The closeout record](phase-1-closeout.md) documents the interpretation, evidence and impact. [Follow-up #23](https://github.com/FawziMasa/UniProjectStudio-OS/issues/23) tracks the outstanding environmental work. The owner has authorized Phase 2 execution one step at a time. P2-M01 source review and the isolated cloud validation in [step 2](phase-2-step-2.md) do not establish Windows host readiness. These prerequisites still gate target setup.
 
 ## Evidence required before dependent work
 

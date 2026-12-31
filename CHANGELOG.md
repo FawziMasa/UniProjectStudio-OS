@@ -42,3 +42,9 @@ No application release or deployment is recorded. Phase 1 foundation acceptance 
 - Recorded explicit owner authorization for incremental Phase 2 execution and completed only the ERD/dictionary reconciliation step.
 - Reviewed the complete proposed inventory and its references. Recorded seven design clarifications and four decision records, with detailed evidence kept private.
 - Added a sanitized source-check summary and preserved pending schema decisions and #23 prerequisites. No database, schema, migration or subsequent step was started.
+
+## Phase 2 · P2-M02 cloud validation
+
+- Created a dedicated disposable MySQL dev/test validation instance with private credentials, separate schemas and scoped identities. Passed 28 isolation, privilege, restart and cleanup checks.
+- Retained the stopped task-owned instance and its data for later revalidation; added no product tables or production configuration.
+- Recorded target setup as blocked by #23. No existing Windows database or service was changed, and no later step was started.

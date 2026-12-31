@@ -37,3 +37,9 @@ The owner directed integration and continued work on main. PR #2 merged at `2b6b
 The owner supplied a private handoff from a separate Windows session. It reports host inventory confirmation, isolated use of the pinned Node/npm toolchain, a test browser, clean tracked source, and successful completion of six repository tests, three HTTP tests, three Chromium tests, dependency tree/audit, formatting, lint, strict types, both builds and Prisma configuration discovery. Global runtimes were reportedly unchanged. The agent corrected process-local npm launcher metadata to use the pinned tools.
 
 These are local-session-reported results. The detailed test log referenced by the handoff was not supplied and this cloud agent did not rerun the Windows checks. The handoff and local paths remain private. This does not establish database connectivity, storage permissions, independent backups, a tested restore or private HTTPS. [Issue #23](https://github.com/FawziMasa/UniProjectStudio-OS/issues/23) retains those prerequisites. Phase 2 remains unauthorized.
+
+## P2-M02 · isolated cloud database validation
+
+[Step 2](phase-2-step-2.md) records 28 passing checks against a newly created official MySQL 8.4.13 container pinned by image digest. Tests verified distinct environment grants, permitted synthetic CRUD/DDL, denied cross-environment and administrative access, restart persistence and fixture cleanup. All new resources were scoped to the task. The instance was stopped with zero product/fixture tables remaining and its own data volume retained. Credentials and detailed resource records remain private.
+
+These checks were executed separately from repository CI. CI does not reproduce this private database run. No Windows instance, protected data or existing authentication was accessed, no backup/restore evidence was established and P2-M03 has not started.

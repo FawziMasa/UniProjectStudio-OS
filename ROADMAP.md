@@ -6,7 +6,7 @@ UPS-MEB-001 r1.0 defines 135 work packages across 12 stages. This public index p
 | --- | --- | --- | --- |
 | 0 | P0-M01 … P0-M06 | 6 | Baseline review and governance remain tracked |
 | 1 | P1-M01 … P1-M20 | 20 | Accepted with deferrals. See closeout. |
-| 2 | P2-M01 … P2-M10 | 10 | Incrementally authorized; step 1 review complete. Isolated setup still depends on #23. |
+| 2 | P2-M01 … P2-M10 | 10 | Incrementally authorized; step 2 cloud validation passed. Target setup still depends on #23. |
 | 3 | P3-M01 … P3-M10 | 10 | Reviewed data contracts |
 | 4 | P4-M01 … P4-M11 | 11 | Approved service interfaces and browser matrix |
 | 5 | P5-M01 … P5-M11 | 11 | Integrated foundations and reviewed rules |
@@ -49,4 +49,5 @@ Phase 1 closes under [the owner acceptance record](docs/phase-1-closeout.md). Th
 ## Phase 2 · one step at a time
 
 - [P2-M01 · Reconcile ERD and dictionary](https://github.com/FawziMasa/UniProjectStudio-OS/issues/24) — [review complete](docs/phase-2-step-1.md), with implementation decisions open.
-- P2-M02 through P2-M10 remain unstarted. Pause after P2-M01; retain environment prerequisites before isolated setup.
+- [P2-M02 · Isolated database setup](https://github.com/FawziMasa/UniProjectStudio-OS/issues/25) — [cloud validation passed](docs/phase-2-step-2.md), Windows target acceptance blocked by #23.
+- P2-M03 through P2-M10 remain unstarted. Pause after the current step; retain prerequisites before target setup.
