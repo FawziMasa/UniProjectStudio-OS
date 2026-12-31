@@ -62,3 +62,9 @@ No application release or deployment is recorded. Phase 1 foundation acceptance 
 - Passed 47 backend/security tests, 35 database regressions, migration/TLS/recovery and real non-root HTTPS enrollment/startup/restart checks. Reproduced the final runtime source from a clean installation in a new disposable instance.
 - Recorded measured compiled-runtime coverage, actual defect fixes, private source commits and explicit threat/acceptance limits. Public repository checks passed locally; hosted results are recorded separately.
 - Preserved public visibility and the original MIT license. Detailed source remains private; #23/#25/#33 and Phase 3 final review #43 retain their gates. No existing Windows data/settings or real account was changed.
+
+## Phase 3 corrective review
+
+- Fixed rejected CSRF writes extending session idle lifetime; accepted writes revalidate before refresh. Private source revision `c8b7a99`.
+- Passed seven focused guard regressions and one real MySQL regression, plus strict compilation. Recorded verification limits separately from the earlier full-suite/coverage evidence.
+- Refreshed private handoff archives and retained outstanding Windows/recovery/acceptance gates. No Phase 4 work began.

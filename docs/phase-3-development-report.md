@@ -40,3 +40,9 @@ The API and threat register were reviewed by the autonomous engineering agent. T
 Existing Windows databases, credentials, services, data directories, firewall settings and personal files were not accessed or changed. Windows compatibility/service account/ACL, intended connectivity and independent recovery readiness remain unverified in [#23](https://github.com/FawziMasa/UniProjectStudio-OS/issues/23), with earlier Phase 2 target/final acceptance in [#25](https://github.com/FawziMasa/UniProjectStudio-OS/issues/25) and [#33](https://github.com/FawziMasa/UniProjectStudio-OS/issues/33). Final Phase 3 review is [#43](https://github.com/FawziMasa/UniProjectStudio-OS/issues/43).
 
 There is no production enrollment/deployment, browser shell or offline grant in this delivery. The authenticated event channel is an outbound metadata foundation, not a durable sync service. Containers used for verification are stopped. Phase 4 has not started.
+
+## Focused corrective review
+
+A later review reproduced and fixed rejected CSRF writes refreshing session idle activity. The private correction is versioned at `c8b7a99`. Seven guard regressions and one real MySQL check passed, with strict compilation. Valid proof still refreshes activity; rejected proof does not, and idle-expired sessions remain rejected. Only newly created synthetic probe rows were removed, and the owned instance was stopped.
+
+To honor the requested usage limit, the earlier 47-case suite, 35 database regressions, full replay and coverage were not rerun for this focused patch. Those remain historical baseline evidence. The private handoff packages include the fix and a separate patch evidence record. #23/#25/#33/#43 remain open for their actual access/recovery/owner-review gates.
