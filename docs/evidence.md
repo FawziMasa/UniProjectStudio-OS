@@ -43,3 +43,7 @@ These are local-session-reported results. The detailed test log referenced by th
 [Step 2](phase-2-step-2.md) records 28 passing checks against a newly created official MySQL 8.4.13 container pinned by image digest. Tests verified distinct environment grants, permitted synthetic CRUD/DDL, denied cross-environment and administrative access, restart persistence and fixture cleanup. All new resources were scoped to the task. The instance was stopped with zero product/fixture tables remaining and its own data volume retained. Credentials and detailed resource records remain private.
 
 These checks were executed separately from repository CI. CI does not reproduce this private database run. No Windows instance, protected data or existing authentication was accessed, no backup/restore evidence was established and P2-M03 has not started.
+
+## Phase 3 cloud evidence
+
+[The Phase 3 report](phase-3-development-report.md) maps tickets #34–43 to actual private implementation, 47 backend/security tests, 35 database regressions, migration/TLS/recovery, clean replay and non-root HTTPS restart. Detailed code and logs remain private. Six repository tests and the full public foundation verification, including three Chromium smoke cases, passed locally. Public hosted CI is distinct and is linked separately in #43. Owner/target acceptance remains open, and Phase 4 has not started.

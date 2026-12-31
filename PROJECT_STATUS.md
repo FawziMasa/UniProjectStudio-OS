@@ -1,6 +1,6 @@
 # Project status
 
-**Phase 1 accepted with deferrals. Phase 2 cloud persistence work implemented and verified; target setup and final acceptance remain open.**
+**Phase 1 accepted with deferrals. Phase 2 cloud persistence and Phase 3 cloud identity/API/audit work are implemented and verified. Intended-target and final owner acceptance remain open.**
 
 The engineering reference is UPS-MEB-001 revision 1.0 with Architecture Baseline v1.3. It supersedes the initial missing-document status in [issue #1](https://github.com/FawziMasa/UniProjectStudio-OS/issues/1). The complete internal reference remains outside Git. The owner confirmed joint MIT publication clearance limited to the Phase 1 scaffolds. No wider rights or release approval is inferred.
 
@@ -13,7 +13,7 @@ The engineering reference is UPS-MEB-001 revision 1.0 with Architecture Baseline
 
 ## Carryover and phase boundary
 
-The owner accepted the delivered foundation and the disclosed deferrals. See the [closeout record](docs/phase-1-closeout.md). P1-M05–08 closed as unrun deferrals; subsequent partial evidence is tracked in [follow-up #23](https://github.com/FawziMasa/UniProjectStudio-OS/issues/23), together with target tool validation, final isolation selection and recovery evidence. Acceptance does not establish environmental readiness. Business, compliance and later publication decisions remain private and unresolved where applicable. The owner now authorizes all remaining Phase 2 work. Cloud persistence results are recorded below; phases 3–11 remain unauthorized.
+The owner accepted the delivered foundation and the disclosed deferrals. See the [closeout record](docs/phase-1-closeout.md). P1-M05–08 closed as unrun deferrals; subsequent partial evidence is tracked in [follow-up #23](https://github.com/FawziMasa/UniProjectStudio-OS/issues/23), together with target tool validation, final isolation selection and recovery evidence. Acceptance does not establish environmental readiness. Business, compliance and later publication decisions remain private and unresolved where applicable. The owner now authorizes all remaining Phase 2 work. Cloud persistence results are recorded below; Phase 3 was subsequently authorized below; phases 4–11 remain unauthorized.
 
 ## Phase 2 · current step
 
@@ -25,4 +25,10 @@ The owner accepted the delivered foundation and the disclosed deferrals. See the
 
 ## Remaining Phase 2 development
 
-[The development report](docs/phase-2-development-report.md) links all 10 work packages. The private implementation includes all 51 proposed models, a baseline migration, synthetic fixtures, 35 database tests, strict transport checks and an isolated recovery rehearsal. Main contains sanitized results and status, with detailed source kept private under the publication boundary. #25 and #33 retain target and final-review gates. No Phase 3 service or production implementation was started.
+[The development report](docs/phase-2-development-report.md) links all 10 work packages. The private implementation includes all 51 proposed models, a baseline migration, synthetic fixtures, 35 database tests, strict transport checks and an isolated recovery rehearsal. Main contains sanitized results and status, with detailed source kept private under the publication boundary. #25 and #33 retain target and final-review gates. At Phase 2 closeout no Phase 3 service had been started. Subsequent authorization and results are recorded below.
+
+## Phase 3 · cloud development verified
+
+[The development report](docs/phase-3-development-report.md) maps all 10 tickets in [milestone 3](https://github.com/FawziMasa/UniProjectStudio-OS/milestone/3). The private source provides authenticated REST/OpenAPI, equal founder administration, sessions/recovery/devices, audit, settings and the transactional metadata-event boundary. Forty-seven backend/security tests and 35 database regressions passed, together with migration/TLS/recovery and non-root HTTPS restart checks. A fresh instance reproduced the final runtime source.
+
+P3-M01–09 have implemented cloud evidence; #43 retains final owner review. Detailed source and generated API are delivered privately under the existing publication boundary. No real account or existing Windows service/database was changed. The earlier #23/#25/#33 target gates remain open. No Phase 4 implementation is authorized or started.

@@ -54,3 +54,11 @@ No application release or deployment is recorded. Phase 1 foundation acceptance 
 - Implemented the private 51-model persistence foundation, baseline migration, synthetic fixtures and technical decision register. Public main retains sanitized reports under the current publication boundary.
 - Passed 35 database tests, repeated migration/status/drift checks, generated-client type checking, strict TLS workflow checks and a synthetic isolated recovery rehearsal.
 - Preserved final Windows readiness, source publication and technical acceptance gates. No Phase 3 service, existing Windows database change or production deployment was performed.
+
+## Phase 3 · cloud identity/API/audit development
+
+- Recorded explicit owner authorization and managed all 10 engineering tickets (#34–43). Kept Phase 4 and later implementation unauthorized.
+- Privately implemented NestJS modules, generated REST/OpenAPI, validated DTOs, equal founder application access, sessions/recovery/device controls, append-only metadata audit, branding/settings/preferences and post-commit authenticated metadata events.
+- Passed 47 backend/security tests, 35 database regressions, migration/TLS/recovery and real non-root HTTPS enrollment/startup/restart checks. Reproduced the final runtime source from a clean installation in a new disposable instance.
+- Recorded measured compiled-runtime coverage, actual defect fixes, private source commits and explicit threat/acceptance limits. Public repository checks passed locally; hosted results are recorded separately.
+- Preserved public visibility and the original MIT license. Detailed source remains private; #23/#25/#33 and Phase 3 final review #43 retain their gates. No existing Windows data/settings or real account was changed.

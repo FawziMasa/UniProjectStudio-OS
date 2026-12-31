@@ -7,7 +7,7 @@ UPS-MEB-001 r1.0 defines 135 work packages across 12 stages. This public index p
 | 0 | P0-M01 … P0-M06 | 6 | Baseline review and governance remain tracked |
 | 1 | P1-M01 … P1-M20 | 20 | Accepted with deferrals. See closeout. |
 | 2 | P2-M01 … P2-M10 | 10 | Cloud persistence work verified. Target setup and final acceptance remain open. |
-| 3 | P3-M01 … P3-M10 | 10 | Reviewed data contracts |
+| 3 | P3-M01 … P3-M10 | 10 | Cloud identity/API/audit verified; final owner/target acceptance remains open. |
 | 4 | P4-M01 … P4-M11 | 11 | Approved service interfaces and browser matrix |
 | 5 | P5-M01 … P5-M11 | 11 | Integrated foundations and reviewed rules |
 | 6 | P6-M01 … P6-M12 | 12 | Operational dependencies and jointly approved parameters |
@@ -44,12 +44,29 @@ Independent cloud checks can proceed alongside the private survey. Host-dependen
 - [P1-M19 · Prepare CI and recovery procedures](https://github.com/FawziMasa/UniProjectStudio-OS/issues/21)
 - [P1-M20 · Review Phase 1 acceptance evidence](https://github.com/FawziMasa/UniProjectStudio-OS/issues/22)
 
-Phase 1 closes under [the owner acceptance record](docs/phase-1-closeout.md). The 135-ticket lifecycle remains the planning reference. [Environmental carryover #23](https://github.com/FawziMasa/UniProjectStudio-OS/issues/23) blocks dependent work. Phase 2 now has incremental owner authorization. Phases 3–11 retain separate authorization gates.
+Phase 1 closes under [the owner acceptance record](docs/phase-1-closeout.md). The 135-ticket lifecycle remains the planning reference. [Environmental carryover #23](https://github.com/FawziMasa/UniProjectStudio-OS/issues/23) blocks dependent work. Phase 2 and Phase 3 now have owner implementation authorization for isolated development. Phases 4–11 retain separate authorization gates.
 
-## Phase 2 · one step at a time
+## Phase 2 · cloud development recorded
 
 - [P2-M01 · Reconcile ERD and dictionary](https://github.com/FawziMasa/UniProjectStudio-OS/issues/24) — [review complete](docs/phase-2-step-1.md), with implementation decisions open.
 - [P2-M02 · Isolated database setup](https://github.com/FawziMasa/UniProjectStudio-OS/issues/25) — [cloud validation passed](docs/phase-2-step-2.md), Windows target acceptance blocked by #23.
 - P2-M03–09 — cloud implementation and verification recorded in [the development report](docs/phase-2-development-report.md).
 - P2-M10 — cloud recovery rehearsal passed; target readiness and final technical review remain open.
-- The owner superseded one-step pacing with authorization to finish Phase 2. Stop before Phase 3.
+- The owner superseded one-step pacing with authorization to finish Phase 2. Phase 3 was separately authorized below.
+
+## Phase 3 · cloud development verified
+
+[Sanitized implementation, verification and review gates](docs/phase-3-development-report.md). All 10 tickets are managed in milestone 3.
+
+- [P3-M01 · Module/configuration foundation](https://github.com/FawziMasa/UniProjectStudio-OS/issues/34) — cloud implementation and tests verified.
+- [P3-M02 · REST/OpenAPI and validation](https://github.com/FawziMasa/UniProjectStudio-OS/issues/35) — cloud implementation and tests verified.
+- [P3-M03 · Authentication and sessions](https://github.com/FawziMasa/UniProjectStudio-OS/issues/36) — cloud implementation and tests verified.
+- [P3-M04 · Equal founder authorization](https://github.com/FawziMasa/UniProjectStudio-OS/issues/37) — cloud implementation and tests verified.
+- [P3-M05 · Password reset and recovery](https://github.com/FawziMasa/UniProjectStudio-OS/issues/38) — cloud implementation and tests verified.
+- [P3-M06 · Device/session registry and history](https://github.com/FawziMasa/UniProjectStudio-OS/issues/39) — cloud implementation and tests verified.
+- [P3-M07 · Audit metadata](https://github.com/FawziMasa/UniProjectStudio-OS/issues/40) — cloud implementation and tests verified.
+- [P3-M08 · Branding, settings and preferences](https://github.com/FawziMasa/UniProjectStudio-OS/issues/41) — cloud implementation and tests verified.
+- [P3-M09 · Transactional/event boundary](https://github.com/FawziMasa/UniProjectStudio-OS/issues/42) — cloud implementation and tests verified.
+- [P3-M10 · Security verification and exit review](https://github.com/FawziMasa/UniProjectStudio-OS/issues/43) — final owner/target acceptance remains open.
+
+Stop before Phase 4. Intended-host and earlier acceptance gates remain explicit; cloud results do not establish a production deployment.

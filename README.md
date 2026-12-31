@@ -4,6 +4,8 @@
 
 The Phase 2 persistence implementation is maintained in a private source package. [Its sanitized development report](docs/phase-2-development-report.md) records verified scope and outstanding acceptance gates.
 
+The Phase 3 identity/API/audit backend and generated API contract are also maintained privately. [The Phase 3 report](docs/phase-3-development-report.md) records verified tests, fresh replay and the final review gate. The public foundation remains independently reproducible with the checks below.
+
 ## Run the checks
 
 Use Git, Python 3.10+, Node.js 24.22.3 and npm 11.19.1 from the repository root. No credentials, environment file or database are needed. The first run downloads packages, Prisma tooling and a Chromium test browser.

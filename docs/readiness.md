@@ -36,3 +36,7 @@ The attached local-session handoff reports success of the Windows scaffold check
 ## Phase 2 development evidence
 
 The owner authorized completing remaining Phase 2 work. [The cloud persistence implementation and rehearsal](phase-2-development-report.md) add validated schema and synthetic recovery evidence. They do not establish Windows target readiness, independent backup availability or final technical acceptance. Those gates remain in #23, #25 and #33.
+
+## Phase 3 development boundary
+
+[Phase 3 cloud results](phase-3-development-report.md) include identity/API/audit tests, fresh replay and non-root HTTPS restart. These checks do not establish intended Windows service-account/ACL compatibility, private connectivity, independent recovery or final owner acceptance. Earlier gates #23/#25/#33 and Phase 3 exit #43 remain explicit. No Phase 4 work or production rollout is implied.
