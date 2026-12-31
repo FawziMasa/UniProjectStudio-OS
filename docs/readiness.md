@@ -1,8 +1,8 @@
 # Phase 1 exit review
 
-**Hold.** The cloud scaffold is testable. Phase 1 acceptance and Phase 2 authorization are separate, outstanding decisions. An issue may be deferred only with a recorded reviewer, impact and approval.
+**Phase 1 accepted with deferrals. Phase 2 readiness remains conditional.** The owner accepted closeout on 2026-12-31. [The closeout record](phase-1-closeout.md) documents the interpretation, evidence and impact. [Follow-up #23](https://github.com/FawziMasa/UniProjectStudio-OS/issues/23) tracks the outstanding environmental work. Phase 2 has no implementation authorization.
 
-## Evidence still required
+## Evidence required before dependent work
 
 | Gate | Present evidence | Impact and next action |
 | --- | --- | --- |
@@ -12,7 +12,7 @@
 | P1-D11 · M08 | No private access or reachability test. | Assess firewall, LAN, ISP restrictions, secure routing, HTTPS trust and usage terms without changing settings. No remote readiness claim. |
 | P1-D05/06/18 | [Linux evidence](evidence.md) and [architecture proposal](architecture.md). | Technical review of versions, development paths and dependency boundaries. Real devices and browser support remain unverified. |
 | P1-D13/14/19 | Recovery design only. Hosted check status belongs to the [PR](https://github.com/FawziMasa/UniProjectStudio-OS/pull/2). | Confirm capacity, independent copies, CI result and review policy. No tested recovery or deployment claim. |
-| P1-D20 · M20 | [Ticket register](phase-1.md). | Resolve or formally defer every open criterion, document technical acceptance and obtain separate implementation authorization. |
+| P1-D20 · M20 | [Ticket register](phase-1.md). | Owner accepted Phase 1 with the disclosed deferrals. Resolve carryover before affected work and obtain separate future implementation authorization. |
 
 ## Database isolation proposal · M12
 

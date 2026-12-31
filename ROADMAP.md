@@ -5,7 +5,7 @@ UPS-MEB-001 r1.0 defines 135 work packages across 12 stages. This public index p
 | Stage | Ticket range | Count | Planning dependency |
 | --- | --- | --- | --- |
 | 0 | P0-M01 … P0-M06 | 6 | Baseline review and governance remain tracked |
-| 1 | P1-M01 … P1-M20 | 20 | Authorized foundation only. See below |
+| 1 | P1-M01 … P1-M20 | 20 | Accepted with deferrals. See closeout. |
 | 2 | P2-M01 … P2-M10 | 10 | Accepted environment and isolation decision |
 | 3 | P3-M01 … P3-M10 | 10 | Reviewed data contracts |
 | 4 | P4-M01 … P4-M11 | 11 | Approved service interfaces and browser matrix |
@@ -17,7 +17,7 @@ UPS-MEB-001 r1.0 defines 135 work packages across 12 stages. This public index p
 | 10 | P10-M01 … P10-M13 | 13 | Integrated tests, operational review and separate launch decision |
 | 11 | P11-M01 … P11-M10 | 10 | Accepted launch and maintenance handover |
 
-## Phase 1
+## Phase 1 · accepted closeout
 
 [Ticket evidence and next actions](docs/phase-1.md) · [Readiness review](docs/readiness.md)
 
@@ -43,3 +43,5 @@ Independent cloud checks can proceed alongside the private survey. Host-dependen
 - [P1-M18 · Run isolated smoke tests](https://github.com/FawziMasa/UniProjectStudio-OS/issues/20)
 - [P1-M19 · Prepare CI and recovery procedures](https://github.com/FawziMasa/UniProjectStudio-OS/issues/21)
 - [P1-M20 · Review Phase 1 acceptance evidence](https://github.com/FawziMasa/UniProjectStudio-OS/issues/22)
+
+Phase 1 closes under [the owner acceptance record](docs/phase-1-closeout.md). The 135-ticket lifecycle remains the planning reference. [Environmental carryover #23](https://github.com/FawziMasa/UniProjectStudio-OS/issues/23) blocks dependent work. Phases 2–11 retain separate authorization gates.

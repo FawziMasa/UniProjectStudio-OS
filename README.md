@@ -1,6 +1,6 @@
 # UniProjectStudio OS
 
-Phase 1 supplies a development workspace, a loopback NestJS liveness check and a static React rendering check. The Prisma configuration has no data source. There is no sign-in, business workflow, offline client or deployed service.
+[Phase 1 is accepted with documented deferrals](docs/phase-1-closeout.md) and supplies a development workspace, a loopback NestJS liveness check and a static React rendering check. The Prisma configuration has no data source. There is no sign-in, business workflow, offline client or deployed service.
 
 ## Run the checks
 
