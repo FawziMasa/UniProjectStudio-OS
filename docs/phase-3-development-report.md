@@ -50,3 +50,7 @@ To honor the requested usage limit, the earlier 47-case suite, 35 database regre
 ## Reserved-key validation follow-up
 
 Private revision `3244099` rejects reserved body/query property names before DTO transformation. A preceding probe showed that transformation silently discarded those keys instead of enforcing rejection. Nine new focused tests passed, including real HTTPS against the actual application pipeline with a database stub; seven session-guard regressions passed again. Strict compilation passed. This is a request-contract correction, not a confirmed prototype-pollution exploit. No database service or Windows host was accessed. Full-suite/replay/coverage evidence was not rerun. The private source/history handoff was refreshed.
+
+## TLS key-permission follow-up
+
+Private revision `fb320cf` rejects group/world permission bits on TLS private-key files before reading them. Three unsafe-mode tests failed on the old loader; all five targeted permission tests passed after the fix, as did strict compilation. Owner-only modes and readable public certificates remain supported. Tests used temporary synthetic text files; no real key, database or host setting was touched. Unix mode checks do not establish Windows ACL readiness. Full suites/replay/coverage were not rerun.

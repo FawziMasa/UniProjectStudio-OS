@@ -73,3 +73,8 @@ No application release or deployment is recorded. Phase 1 foundation acceptance 
 
 - Reject reserved JSON keys before DTO transformation, including nested body/query keys, while preserving safe values. Private revision `3244099`.
 - Passed nine focused input/HTTPS tests and seven guard regressions with strict compilation. No database service or Windows access; no new full-suite/coverage claim. Updated private handoff packages.
+
+## Phase 3 TLS key-permission fix
+
+- Reject group/world permission bits on TLS private-key files before reading them. Private revision `fb320cf`.
+- Passed five focused synthetic-filesystem tests and strict compilation; no existing permissions changed. Windows ACL validation and full-suite/replay/coverage remain outside this patch check. Refreshed the private handoff.

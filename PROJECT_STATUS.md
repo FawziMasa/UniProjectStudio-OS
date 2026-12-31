@@ -36,3 +36,5 @@ P3-M01–09 have implemented cloud evidence; #43 retains final owner review. Det
 A focused Phase 3 corrective review fixed CSRF rejection extending idle activity. Eight targeted checks and strict compilation passed; see the Phase 3 report. Earlier full-suite/replay evidence remains baseline evidence. Host/recovery and owner acceptance gates are unchanged.
 
 A bounded follow-up corrected reserved JSON properties bypassing strict input rejection. Nine focused input tests and seven existing guard tests passed with strict compilation; private source revision `3244099`. Full-suite/replay figures remain historical baseline evidence.
+
+One further bounded Phase 3 fix rejects unsafe TLS private-key permission modes at startup. Five targeted tests and strict compilation passed; private revision `fb320cf`. Windows ACL and other acceptance gates remain open.
