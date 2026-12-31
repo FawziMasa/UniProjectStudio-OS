@@ -34,7 +34,7 @@
     "typescript-eslint": "8.79.0"
   },
   "overrides": {
-    "glob": "14.0.9",
+    "glob": "15.0.20",
     "minimatch": "11.0.31",
     "effect": "3.22.6",
     "mysql2": "3.27.0"

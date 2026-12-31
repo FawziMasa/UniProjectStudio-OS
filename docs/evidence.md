@@ -15,7 +15,7 @@ The private reference uses its own control date. Observations here use the execu
 | M15, M18 | `npm run test:api` and standalone `node backend/dist/main.js` with loopback HTTP request | NestJS 12.8.0, Jest 30.5.2, Supertest 7.3.2. Three tests passed. GET returned 200 and only the status field. POST and unversioned GET returned 404. |
 | M16, M18 | `npm run test:web` against Vite preview | React 19.3.1, Vite 8.4.6, Playwright 1.66.1. Three widths passed at 375, 768 and 1440 px. Linux Chromium 156 and Playwright headless Chrome 161 exercised separately. |
 | M17 | `npm run test:tools` | Prisma 7.10.1 reported its version and loaded the typed config. No client, schema, connection or MySQL compatibility test. |
-| M19–20 | [Hosted checks](https://github.com/FawziMasa/UniProjectStudio-OS/pull/2/checks) | Earlier runs queued without a runner at inspection. Check the current head on GitHub. No restore drill, production release or signoff. |
+| M19–20 | [Hosted checks](https://github.com/FawziMasa/UniProjectStudio-OS/pull/2/checks) | Run 52854201952 failed on npm audit after a newer glob advisory. That revision skipped browser installation and verification. The follow-up uses glob 15.0.20 and repeats local checks. Check the current head on GitHub. No restore drill, production release or signoff. |
 
 ## Diagnostics and limits
 
@@ -23,3 +23,7 @@ The private reference uses its own control date. Observations here use the execu
 - The lock contains the per-package license inventory. `npm run check:tools` checks registry origins and integrity metadata and summarizes licenses across optional platforms. Two entries omit license metadata. The installed busboy 1.6.0 and streamsearch 1.1.0 LICENSE files contain MIT terms. Keep upstream notices. No legal certification is implied.
 - The first Jest run could not load the framework's ESM dependencies. Enabling Node VM modules for Jest fixed loading. The experimental warning remains. Playwright initially left a stale Vite lock after shutdown. Graceful termination fixed the repeated-run failure. Two consecutive browser runs passed.
 - The smoke checks do not measure product coverage, recovery time, business behavior, accessibility conformance or physical-device support. No AT suite is marked complete. The public-file checks cover only part of NT-12.
+
+## Fresh-clone replay and audit follow-up
+
+A fresh HTTPS clone at `a579718` completed the documented local install and verification, including all 12 tests. A subsequent audit found GHSA-ph72-6qx5-m2gq and GHSA-w4g8-mp59-hhc3 affecting glob 14.0.9. The override is updated to 15.0.20. A new clean install reported zero known vulnerabilities. Hosted verification remains a separate observation.

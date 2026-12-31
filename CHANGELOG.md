@@ -11,3 +11,7 @@ Engineering reference adopted — UPS-MEB-001 revision 1.0, Architecture Baselin
 - Added Jest, Supertest and Playwright smoke checks, graceful preview teardown and a read-only GitHub Actions workflow. Documented recovery preparations.
 
 No release, deployment or phase acceptance is recorded.
+
+### Fixed
+
+- Updated the glob override to 15.0.20 after hosted audit detected new advisories. Repeated clean installation and verification.
