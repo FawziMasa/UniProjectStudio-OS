@@ -10,7 +10,7 @@ Engineering reference adopted — UPS-MEB-001 revision 1.0, Architecture Baselin
 - Added a NestJS liveness check, a React rendering page and Prisma tooling without a schema or database connection.
 - Added Jest, Supertest and Playwright smoke checks, graceful preview teardown and a read-only GitHub Actions workflow. Documented recovery preparations.
 
-No release, deployment or phase acceptance is recorded.
+No application release or deployment is recorded. Phase 1 foundation acceptance is recorded below.
 
 ### Fixed
 
@@ -18,10 +18,16 @@ No release, deployment or phase acceptance is recorded.
 
 ### Integration
 
-- Merged PR #2 into main at the owner’s direction and updated contribution instructions for direct main commits. Recorded successful hosted checks for the foundation. Phase 1 host survey and acceptance remain open.
+- Merged PR #2 into main at the owner’s direction and updated contribution instructions for direct main commits. Recorded successful hosted checks for the foundation. At integration, the Phase 1 host survey and acceptance remained open.
 
 ### Phase 1 acceptance · 2026-12-31
 
 - Recorded owner acceptance, finalized all 20 milestone dispositions and documented the closeout on main.
 - Carried the four unrun host survey tickets and related readiness dependencies to follow-up #23. Deferred checks retain their unverified status.
 - Kept Phase 2 and subsequent implementation gated on separate authorization.
+
+### Readiness handoff review · 2026-12-31
+
+- Recorded local-session-reported Windows scaffold verification and isolated toolchain alignment, with the detailed log pending independent review.
+- Updated #23 prerequisites for writable storage, authenticated database inspection, independent recovery and availability/private connectivity. Kept the source handoff and host-specific evidence private.
+- Preserved the accepted Phase 1 closeout and the Phase 2 implementation boundary.

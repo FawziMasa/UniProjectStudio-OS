@@ -2,7 +2,7 @@
 
 **Cloud Linux x64 · 2026-12-30 UTC by runner clock · engineering agent · [PR #2](https://github.com/FawziMasa/UniProjectStudio-OS/pull/2)**
 
-The private reference uses its own control date. Observations here use the execution clock. Results apply to the feature branch, with implementation through `a6b131d`. No human approval or Windows results are implied.
+The private reference uses its own control date. Observations here use the execution clock. Results apply to the feature branch, with implementation through `a6b131d`. This initial cloud record is historical. Subsequent acceptance and reported Windows evidence are recorded below.
 
 ## Compatibility and checks
 
@@ -31,3 +31,9 @@ A fresh HTTPS clone at `a579718` completed the documented local install and veri
 ## Main integration · 2026-12-31
 
 The owner directed integration and continued work on main. PR #2 merged at `2b6b4b2` with the passing head `137de5c`. [Run 52935560415](https://github.com/FawziMasa/UniProjectStudio-OS/actions/runs/52935560415) passed every step, including audit, browser installation and complete verification. Main push checks are separate from that result. This workflow direction does not close the remaining host survey or Phase 1 acceptance gates.
+
+## Local-session handoff received · 2026-12-31
+
+The owner supplied a private handoff from a separate Windows session. It reports host inventory confirmation, isolated use of the pinned Node/npm toolchain, a test browser, clean tracked source, and successful completion of six repository tests, three HTTP tests, three Chromium tests, dependency tree/audit, formatting, lint, strict types, both builds and Prisma configuration discovery. Global runtimes were reportedly unchanged. The agent corrected process-local npm launcher metadata to use the pinned tools.
+
+These are local-session-reported results. The detailed test log referenced by the handoff was not supplied and this cloud agent did not rerun the Windows checks. The handoff and local paths remain private. This does not establish database connectivity, storage permissions, independent backups, a tested restore or private HTTPS. [Issue #23](https://github.com/FawziMasa/UniProjectStudio-OS/issues/23) retains those prerequisites. Phase 2 remains unauthorized.
