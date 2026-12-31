@@ -34,3 +34,5 @@ The owner accepted the delivered foundation and the disclosed deferrals. See the
 P3-M01–09 have implemented cloud evidence; #43 retains final owner review. Detailed source and generated API are delivered privately under the existing publication boundary. No real account or existing Windows service/database was changed. The earlier #23/#25/#33 target gates remain open. No Phase 4 implementation is authorized or started.
 
 A focused Phase 3 corrective review fixed CSRF rejection extending idle activity. Eight targeted checks and strict compilation passed; see the Phase 3 report. Earlier full-suite/replay evidence remains baseline evidence. Host/recovery and owner acceptance gates are unchanged.
+
+A bounded follow-up corrected reserved JSON properties bypassing strict input rejection. Nine focused input tests and seven existing guard tests passed with strict compilation; private source revision `3244099`. Full-suite/replay figures remain historical baseline evidence.

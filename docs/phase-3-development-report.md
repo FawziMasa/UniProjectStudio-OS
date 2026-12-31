@@ -46,3 +46,7 @@ There is no production enrollment/deployment, browser shell or offline grant in 
 A later review reproduced and fixed rejected CSRF writes refreshing session idle activity. The private correction is versioned at `c8b7a99`. Seven guard regressions and one real MySQL check passed, with strict compilation. Valid proof still refreshes activity; rejected proof does not, and idle-expired sessions remain rejected. Only newly created synthetic probe rows were removed, and the owned instance was stopped.
 
 To honor the requested usage limit, the earlier 47-case suite, 35 database regressions, full replay and coverage were not rerun for this focused patch. Those remain historical baseline evidence. The private handoff packages include the fix and a separate patch evidence record. #23/#25/#33/#43 remain open for their actual access/recovery/owner-review gates.
+
+## Reserved-key validation follow-up
+
+Private revision `3244099` rejects reserved body/query property names before DTO transformation. A preceding probe showed that transformation silently discarded those keys instead of enforcing rejection. Nine new focused tests passed, including real HTTPS against the actual application pipeline with a database stub; seven session-guard regressions passed again. Strict compilation passed. This is a request-contract correction, not a confirmed prototype-pollution exploit. No database service or Windows host was accessed. Full-suite/replay/coverage evidence was not rerun. The private source/history handoff was refreshed.

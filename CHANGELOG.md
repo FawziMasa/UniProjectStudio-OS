@@ -68,3 +68,8 @@ No application release or deployment is recorded. Phase 1 foundation acceptance 
 - Fixed rejected CSRF writes extending session idle lifetime; accepted writes revalidate before refresh. Private source revision `c8b7a99`.
 - Passed seven focused guard regressions and one real MySQL regression, plus strict compilation. Recorded verification limits separately from the earlier full-suite/coverage evidence.
 - Refreshed private handoff archives and retained outstanding Windows/recovery/acceptance gates. No Phase 4 work began.
+
+## Phase 3 input-validation follow-up
+
+- Reject reserved JSON keys before DTO transformation, including nested body/query keys, while preserving safe values. Private revision `3244099`.
+- Passed nine focused input/HTTPS tests and seven guard regressions with strict compilation. No database service or Windows access; no new full-suite/coverage claim. Updated private handoff packages.
