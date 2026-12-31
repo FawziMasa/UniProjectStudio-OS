@@ -4,6 +4,8 @@
 
 The owner instructed “all is accepted, wrap and finish all of phase 1” after the reported cloud checks, main integration and outstanding target survey. This is recorded as acceptance of the delivered development foundation and deferral of the disclosed unrun host checks. It does not establish new host facts, joint business decisions, broader publication rights or permission for a subsequent implementation phase.
 
+The authorization statements below describe the Phase 1 closeout control state. For subsequent incremental Phase 2 authorization, see [current status](../PROJECT_STATUS.md) and [step 1](phase-2-step-1.md).
+
 ## Accepted deliverables
 
 - P1-M01–04 — Scope, sanitized repository, working agreements, main workflow and public content checks. MIT preserved.

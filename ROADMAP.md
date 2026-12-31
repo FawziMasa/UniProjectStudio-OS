@@ -6,7 +6,7 @@ UPS-MEB-001 r1.0 defines 135 work packages across 12 stages. This public index p
 | --- | --- | --- | --- |
 | 0 | P0-M01 … P0-M06 | 6 | Baseline review and governance remain tracked |
 | 1 | P1-M01 … P1-M20 | 20 | Accepted with deferrals. See closeout. |
-| 2 | P2-M01 … P2-M10 | 10 | Accepted environment and isolation decision |
+| 2 | P2-M01 … P2-M10 | 10 | Incrementally authorized; step 1 review complete. Isolated setup still depends on #23. |
 | 3 | P3-M01 … P3-M10 | 10 | Reviewed data contracts |
 | 4 | P4-M01 … P4-M11 | 11 | Approved service interfaces and browser matrix |
 | 5 | P5-M01 … P5-M11 | 11 | Integrated foundations and reviewed rules |
@@ -44,4 +44,9 @@ Independent cloud checks can proceed alongside the private survey. Host-dependen
 - [P1-M19 · Prepare CI and recovery procedures](https://github.com/FawziMasa/UniProjectStudio-OS/issues/21)
 - [P1-M20 · Review Phase 1 acceptance evidence](https://github.com/FawziMasa/UniProjectStudio-OS/issues/22)
 
-Phase 1 closes under [the owner acceptance record](docs/phase-1-closeout.md). The 135-ticket lifecycle remains the planning reference. [Environmental carryover #23](https://github.com/FawziMasa/UniProjectStudio-OS/issues/23) blocks dependent work. Phases 2–11 retain separate authorization gates.
+Phase 1 closes under [the owner acceptance record](docs/phase-1-closeout.md). The 135-ticket lifecycle remains the planning reference. [Environmental carryover #23](https://github.com/FawziMasa/UniProjectStudio-OS/issues/23) blocks dependent work. Phase 2 now has incremental owner authorization. Phases 3–11 retain separate authorization gates.
+
+## Phase 2 · one step at a time
+
+- [P2-M01 · Reconcile ERD and dictionary](https://github.com/FawziMasa/UniProjectStudio-OS/issues/24) — [review complete](docs/phase-2-step-1.md), with implementation decisions open.
+- P2-M02 through P2-M10 remain unstarted. Pause after P2-M01; retain environment prerequisites before isolated setup.
