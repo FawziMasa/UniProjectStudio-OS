@@ -15,7 +15,7 @@ The default build installs with lifecycle hooks disabled. Release pin changes re
 ## Workflow
 
 1. Select an existing issue in [Phase 1](https://github.com/FawziMasa/UniProjectStudio-OS/milestone/1) and verify dependencies. Keep public summaries free of confidential requirements.
-2. Branch from updated main as `feature/p1-mNN-summary` or continue the assigned branch. Commit focused changes with the milestone and issue number. Do not rewrite shared history.
+2. Per the owner’s current instruction, work directly on main after a fast-forward pull. Commit focused changes with the milestone and issue number. Do not rewrite shared history.
 3. Stage only intended paths. Inspect `git diff --cached`, run `git diff --cached --check` and the README commands. The Python check reads the index. Filename and text rules catch selected indicators only. Manually review all content, including archives and binary additions. Never publish a suspected secret to demonstrate a failure.
-4. Update traceability, evidence, status and changelog. Open a pull request with test results, risks, unresolved decisions and a rollback approach. Request technical review before merge. Check hosted results separately. Record unavailable checks as pending.
+4. Update traceability, evidence, status and changelog. For direct commits on main, record test results, risks, unresolved decisions and a rollback approach in the linked issue. Use a pull request when requested by the owner. Check hosted results separately. Record unavailable checks as pending.
 5. Report sensitive findings privately to the owner. Stop publication, revoke affected credentials through authorized channels and coordinate cleanup. Deleting a file in a later commit cannot undo disclosure.

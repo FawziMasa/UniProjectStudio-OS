@@ -15,3 +15,7 @@ No release, deployment or phase acceptance is recorded.
 ### Fixed
 
 - Updated the glob override to 15.0.20 after hosted audit detected new advisories. Repeated clean installation and verification.
+
+### Integration
+
+- Merged PR #2 into main at the owner’s direction and updated contribution instructions for direct main commits. Recorded successful hosted checks for the foundation. Phase 1 host survey and acceptance remain open.

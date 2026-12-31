@@ -27,3 +27,7 @@ The private reference uses its own control date. Observations here use the execu
 ## Fresh-clone replay and audit follow-up
 
 A fresh HTTPS clone at `a579718` completed the documented local install and verification, including all 12 tests. A subsequent audit found GHSA-ph72-6qx5-m2gq and GHSA-w4g8-mp59-hhc3 affecting glob 14.0.9. The override is updated to 15.0.20. A new clean install reported zero known vulnerabilities. Hosted verification remains a separate observation.
+
+## Main integration · 2026-12-31
+
+The owner directed integration and continued work on main. PR #2 merged at `2b6b4b2` with the passing head `137de5c`. [Run 52935560415](https://github.com/FawziMasa/UniProjectStudio-OS/actions/runs/52935560415) passed every step, including audit, browser installation and complete verification. Main push checks are separate from that result. This workflow direction does not close the remaining host survey or Phase 1 acceptance gates.

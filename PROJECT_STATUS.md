@@ -6,9 +6,9 @@ The engineering reference is UPS-MEB-001 revision 1.0 with Architecture Baseline
 
 ## Current work
 
-- [PR #2](https://github.com/FawziMasa/UniProjectStudio-OS/pull/2) contains the proposed foundation for review. Merge and technical signoff remain pending.
+- [PR #2](https://github.com/FawziMasa/UniProjectStudio-OS/pull/2) was merged into main at `2b6b4b2` under the owner’s explicit direction. Subsequent work continues on main. Overall Phase 1 technical acceptance remains pending.
 - [All 20 tickets](docs/phase-1.md) are mapped to the [roadmap](ROADMAP.md), source references, next actions and the [evidence log](docs/evidence.md).
-- The Linux workspace passed local repository, dependency, build, HTTP and Chromium smoke checks. Hosted CI must be verified separately. No business feature, production data, user account, schema or deployment was created.
+- The Linux workspace passed local repository, dependency, build, HTTP and Chromium smoke checks. Hosted run [52935560415](https://github.com/FawziMasa/UniProjectStudio-OS/actions/runs/52935560415) passed for `137de5c`, which is included in the merge. Main push checks are recorded separately. No business feature, production data, user account, schema or deployment was created.
 - Windows hardware, storage, existing MySQL and network evidence is unavailable. The read-only checklist is private. No host access or change was attempted.
 
 ## Outstanding decisions
