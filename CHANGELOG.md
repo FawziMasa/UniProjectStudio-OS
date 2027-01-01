@@ -78,3 +78,9 @@ No application release or deployment is recorded. Phase 1 foundation acceptance 
 
 - Reject group/world permission bits on TLS private-key files before reading them. Private revision `fb320cf`.
 - Passed five focused synthetic-filesystem tests and strict compilation; no existing permissions changed. Windows ACL validation and full-suite/replay/coverage remain outside this patch check. Refreshed the private handoff.
+
+## Phase 3 integrated verification
+
+- Completed a clean-install, fresh-instance combined run after all three follow-up security fixes. All 69 backend/security checks and 35 database regressions passed, with migration/TLS/recovery and actual non-root HTTPS cold-restart authentication.
+- Recorded current coverage scope, dependency audit, source identity and engineering review. Prepared a private owner acceptance packet and refreshed the source/history handoff. No further application fix was needed.
+- Closed the combined-regression gap while retaining #43 owner acceptance and #23/#25/#33 target/recovery gates. Existing Windows data/settings were untouched. Phase 4 remains unauthorized.

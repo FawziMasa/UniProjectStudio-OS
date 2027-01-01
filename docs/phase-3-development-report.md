@@ -1,5 +1,7 @@
 # Phase 3 development report
 
+**Latest status:** [The integrated verification](phase-3-integrated-verification.md) passed all 69 backend/security checks and 35 database regressions with every follow-up fix included. Earlier sections below preserve historical results; their focused-only limits are superseded by that new run. Owner/target gates remain open.
+
 **Cloud identity/API/audit implementation verified; final owner acceptance remains open.** The owner authorized completing Phase 3 after the Phase 2 cloud implementation. Phase 4 and later implementation remain unauthorized. The earlier Windows and recovery gates are not silently closed.
 
 ## Delivered work and traceability

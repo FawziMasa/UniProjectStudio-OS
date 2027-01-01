@@ -40,3 +40,7 @@ The owner authorized completing remaining Phase 2 work. [The cloud persistence i
 ## Phase 3 development boundary
 
 [Phase 3 cloud results](phase-3-development-report.md) include identity/API/audit tests, fresh replay and non-root HTTPS restart. These checks do not establish intended Windows service-account/ACL compatibility, private connectivity, independent recovery or final owner acceptance. Earlier gates #23/#25/#33 and Phase 3 exit #43 remain explicit. No Phase 4 work or production rollout is implied.
+
+## Integrated run disposition
+
+The [current combined verification](phase-3-integrated-verification.md) closes the previously unrun full-regression task. All cloud evidence for Phase 3 owner review is ready. It does not close the target Windows, independent recovery or owner-acceptance gates, and does not authorize Phase 4.

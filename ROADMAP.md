@@ -56,7 +56,7 @@ Phase 1 closes under [the owner acceptance record](docs/phase-1-closeout.md). Th
 
 ## Phase 3 · cloud development verified
 
-[Sanitized implementation, verification and review gates](docs/phase-3-development-report.md). All 10 tickets are managed in milestone 3.
+[Sanitized implementation](docs/phase-3-development-report.md) and [latest integrated verification](docs/phase-3-integrated-verification.md). All 10 tickets are managed in milestone 3. All feasible cloud verification, including the later fixes, passed: 69 backend/security checks and 35 database regressions. Owner acceptance remains open in #43.
 
 - [P3-M01 · Module/configuration foundation](https://github.com/FawziMasa/UniProjectStudio-OS/issues/34) — cloud implementation and tests verified.
 - [P3-M02 · REST/OpenAPI and validation](https://github.com/FawziMasa/UniProjectStudio-OS/issues/35) — cloud implementation and tests verified.
@@ -67,6 +67,6 @@ Phase 1 closes under [the owner acceptance record](docs/phase-1-closeout.md). Th
 - [P3-M07 · Audit metadata](https://github.com/FawziMasa/UniProjectStudio-OS/issues/40) — cloud implementation and tests verified.
 - [P3-M08 · Branding, settings and preferences](https://github.com/FawziMasa/UniProjectStudio-OS/issues/41) — cloud implementation and tests verified.
 - [P3-M09 · Transactional/event boundary](https://github.com/FawziMasa/UniProjectStudio-OS/issues/42) — cloud implementation and tests verified.
-- [P3-M10 · Security verification and exit review](https://github.com/FawziMasa/UniProjectStudio-OS/issues/43) — final owner/target acceptance remains open.
+- [P3-M10 · Security verification and exit review](https://github.com/FawziMasa/UniProjectStudio-OS/issues/43) — cloud verification and engineering review complete; final owner/target acceptance remains open.
 
 Stop before Phase 4. Intended-host and earlier acceptance gates remain explicit; cloud results do not establish a production deployment.

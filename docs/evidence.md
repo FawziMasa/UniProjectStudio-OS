@@ -47,3 +47,7 @@ These checks were executed separately from repository CI. CI does not reproduce 
 ## Phase 3 cloud evidence
 
 [The Phase 3 report](phase-3-development-report.md) maps tickets #34–43 to actual private implementation, 47 backend/security tests, 35 database regressions, migration/TLS/recovery, clean replay and non-root HTTPS restart. Detailed code and logs remain private. Six repository tests and the full public foundation verification, including three Chromium smoke cases, passed locally. Public hosted CI is distinct and is linked separately in #43. Owner/target acceptance remains open, and Phase 4 has not started.
+
+## Current integrated Phase 3 evidence
+
+[The full integrated run](phase-3-integrated-verification.md) includes all follow-up fixes and passed 69 backend/security checks, 35 database regressions, four migration/transport workflow groups, synthetic recovery and actual HTTPS cold restart. Runtime `fb320cf` and private source/evidence `1cf47f5` are linked to the machine-readable private record and owner packet. Public repository checks pass separately; hosted evidence is recorded in #43. Owner/Windows/recovery acceptance remains pending.

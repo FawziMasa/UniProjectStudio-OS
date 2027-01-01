@@ -29,12 +29,8 @@ The owner accepted the delivered foundation and the disclosed deferrals. See the
 
 ## Phase 3 · cloud development verified
 
-[The development report](docs/phase-3-development-report.md) maps all 10 tickets in [milestone 3](https://github.com/FawziMasa/UniProjectStudio-OS/milestone/3). The private source provides authenticated REST/OpenAPI, equal founder administration, sessions/recovery/devices, audit, settings and the transactional metadata-event boundary. Forty-seven backend/security tests and 35 database regressions passed, together with migration/TLS/recovery and non-root HTTPS restart checks. A fresh instance reproduced the final runtime source.
+[The development report](docs/phase-3-development-report.md) maps all 10 tickets in [milestone 3](https://github.com/FawziMasa/UniProjectStudio-OS/milestone/3). The private source provides authenticated REST/OpenAPI, equal founder administration, sessions/recovery/devices, audit, settings and the transactional metadata-event boundary. The latest integrated run passed 69 backend/security checks and 35 database regressions, together with migration/TLS/recovery and non-root HTTPS restart checks. A fresh instance verified the runtime source including all follow-up fixes.
 
 P3-M01–09 have implemented cloud evidence; #43 retains final owner review. Detailed source and generated API are delivered privately under the existing publication boundary. No real account or existing Windows service/database was changed. The earlier #23/#25/#33 target gates remain open. No Phase 4 implementation is authorized or started.
 
-A focused Phase 3 corrective review fixed CSRF rejection extending idle activity. Eight targeted checks and strict compilation passed; see the Phase 3 report. Earlier full-suite/replay evidence remains baseline evidence. Host/recovery and owner acceptance gates are unchanged.
-
-A bounded follow-up corrected reserved JSON properties bypassing strict input rejection. Nine focused input tests and seven existing guard tests passed with strict compilation; private source revision `3244099`. Full-suite/replay figures remain historical baseline evidence.
-
-One further bounded Phase 3 fix rejects unsafe TLS private-key permission modes at startup. Five targeted tests and strict compilation passed; private revision `fb320cf`. Windows ACL and other acceptance gates remain open.
+[The integrated verification record](docs/phase-3-integrated-verification.md) supersedes earlier focused-only verification limits. Source/evidence `1cf47f5` (runtime `fb320cf`) is privately versioned and packaged with an owner review packet. All feasible Phase 3 cloud verification is complete; #43 remains pending owner acceptance. Windows/recovery and earlier #23/#25/#33 gates remain unverified. Stop before Phase 4.
