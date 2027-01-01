@@ -51,3 +51,7 @@ These checks were executed separately from repository CI. CI does not reproduce 
 ## Current integrated Phase 3 evidence
 
 [The full integrated run](phase-3-integrated-verification.md) includes all follow-up fixes and passed 69 backend/security checks, 35 database regressions, four migration/transport workflow groups, synthetic recovery and actual HTTPS cold restart. Runtime `fb320cf` and private source/evidence `1cf47f5` are linked to the machine-readable private record and owner packet. Public repository checks pass separately; hosted evidence is recorded in #43. Owner/Windows/recovery acceptance remains pending.
+
+## Current Phase 4 evidence
+
+Fresh private runtime `743e901` passed 69 backend/security, 35 database, 8 shell contract and 136 browser test cases (19 scoped skips), with migration/recovery/non-root HTTPS restart and zero known dependency vulnerabilities. [The report](phase-4-development-report.md) details the scope and caveats. Public scaffold CI is separate; #54 and earlier owner/target gates remain open.

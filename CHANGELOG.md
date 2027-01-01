@@ -84,3 +84,10 @@ No application release or deployment is recorded. Phase 1 foundation acceptance 
 - Completed a clean-install, fresh-instance combined run after all three follow-up security fixes. All 69 backend/security checks and 35 database regressions passed, with migration/TLS/recovery and actual non-root HTTPS cold-restart authentication.
 - Recorded current coverage scope, dependency audit, source identity and engineering review. Prepared a private owner acceptance packet and refreshed the source/history handoff. No further application fix was needed.
 - Closed the combined-regression gap while retaining #43 owner acceptance and #23/#25/#33 target/recovery gates. Existing Windows data/settings were untouched. Phase 4 remains unauthorized.
+
+## Phase 4 · private shell engineering verified
+
+- Recorded explicit Phase 4 authorization and managed eleven work packages (#44–54). Preserved the source-publication boundary and original public MIT license.
+- Implemented the private responsive React shell, identity/settings screens, four sample layouts, table/form/command patterns and guarded preferences. Added a test HTTPS PWA with public-shell-only caching and versioned local metadata.
+- Fixed mobile scroll containment/search labeling, setting-save/loading races, explicit empty profile JSON and exact secure WebSocket CSP compatibility.
+- Recorded fresh cross-engine browser/accessibility and complete backend/database/recovery/restart evidence. Kept owner design/physical-device and earlier target/recovery gates open. Stop before Phase 5.

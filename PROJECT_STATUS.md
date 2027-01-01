@@ -1,6 +1,6 @@
 # Project status
 
-**Phase 1 accepted with deferrals. Phase 2 cloud persistence and Phase 3 cloud identity/API/audit work are implemented and verified. Intended-target and final owner acceptance remain open.**
+**Phase 1 accepted with deferrals. Phase 2 persistence, Phase 3 identity/API/audit and Phase 4 responsive shell cloud engineering are implemented and verified. Intended-target and final owner/design acceptance remain open.**
 
 The engineering reference is UPS-MEB-001 revision 1.0 with Architecture Baseline v1.3. It supersedes the initial missing-document status in [issue #1](https://github.com/FawziMasa/UniProjectStudio-OS/issues/1). The complete internal reference remains outside Git. The owner confirmed joint MIT publication clearance limited to the Phase 1 scaffolds. No wider rights or release approval is inferred.
 
@@ -13,7 +13,7 @@ The engineering reference is UPS-MEB-001 revision 1.0 with Architecture Baseline
 
 ## Carryover and phase boundary
 
-The owner accepted the delivered foundation and the disclosed deferrals. See the [closeout record](docs/phase-1-closeout.md). P1-M05–08 closed as unrun deferrals; subsequent partial evidence is tracked in [follow-up #23](https://github.com/FawziMasa/UniProjectStudio-OS/issues/23), together with target tool validation, final isolation selection and recovery evidence. Acceptance does not establish environmental readiness. Business, compliance and later publication decisions remain private and unresolved where applicable. The owner now authorizes all remaining Phase 2 work. Cloud persistence results are recorded below; Phase 3 was subsequently authorized below; phases 4–11 remain unauthorized.
+The owner accepted the delivered foundation and the disclosed deferrals. See the [closeout record](docs/phase-1-closeout.md). P1-M05–08 closed as unrun deferrals; subsequent partial evidence is tracked in [follow-up #23](https://github.com/FawziMasa/UniProjectStudio-OS/issues/23), together with target tool validation, final isolation selection and recovery evidence. Acceptance does not establish environmental readiness. Business, compliance and later publication decisions remain private and unresolved where applicable. The owner now authorizes all remaining Phase 2 work. Cloud persistence results are recorded below; Phase 3 was subsequently authorized below; phases 5–11 remain unauthorized.
 
 ## Phase 2 · current step
 
@@ -31,6 +31,12 @@ The owner accepted the delivered foundation and the disclosed deferrals. See the
 
 [The development report](docs/phase-3-development-report.md) maps all 10 tickets in [milestone 3](https://github.com/FawziMasa/UniProjectStudio-OS/milestone/3). The private source provides authenticated REST/OpenAPI, equal founder administration, sessions/recovery/devices, audit, settings and the transactional metadata-event boundary. The latest integrated run passed 69 backend/security checks and 35 database regressions, together with migration/TLS/recovery and non-root HTTPS restart checks. A fresh instance verified the runtime source including all follow-up fixes.
 
-P3-M01–09 have implemented cloud evidence; #43 retains final owner review. Detailed source and generated API are delivered privately under the existing publication boundary. No real account or existing Windows service/database was changed. The earlier #23/#25/#33 target gates remain open. No Phase 4 implementation is authorized or started.
+P3-M01–09 have implemented cloud evidence; #43 retains final owner review. Detailed source and generated API are delivered privately under the existing publication boundary. No real account or existing Windows service/database was changed. The earlier #23/#25/#33 target gates remain open. Phase 4 was subsequently authorized; current evidence is recorded below.
 
-[The integrated verification record](docs/phase-3-integrated-verification.md) supersedes earlier focused-only verification limits. Source/evidence `1cf47f5` (runtime `fb320cf`) is privately versioned and packaged with an owner review packet. All feasible Phase 3 cloud verification is complete; #43 remains pending owner acceptance. Windows/recovery and earlier #23/#25/#33 gates remain unverified. Stop before Phase 4.
+[The integrated verification record](docs/phase-3-integrated-verification.md) supersedes earlier focused-only verification limits. Source/evidence `1cf47f5` (runtime `fb320cf`) is privately versioned and packaged with an owner review packet. All feasible Phase 3 cloud verification is complete; #43 remains pending owner acceptance. Windows/recovery and earlier #23/#25/#33 gates remain unverified. Phase 4 was subsequently authorized below.
+
+## Phase 4 · cloud engineering verified
+
+[The sanitized report](docs/phase-4-development-report.md) maps all eleven tickets in milestone 4. The private responsive shell and test PWA extend the guarded API, with twelve routes, identity/settings, personal layouts/views, keyboard navigation, preview forms/tables and local metadata foundations. Fresh full verification passed 69 backend/security, 35 database, 8 contract and 136 browser test cases (19 scoped skips), plus migration/recovery/restart. No Phase 5 implementation was started.
+
+P4-M01–10 have verified implementation evidence. #54 remains open for owner design and actual-device acceptance. Existing #23/#25/#33/#43 gates remain open. The complete internal reference, source and raw evidence stay private under the existing publication boundary; public main contains only sanitized records. Stop before Phase 5.

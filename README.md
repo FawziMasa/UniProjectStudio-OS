@@ -1,10 +1,12 @@
 # UniProjectStudio OS
 
-[Phase 1 is accepted with documented deferrals](docs/phase-1-closeout.md) and supplies a development workspace, a loopback NestJS liveness check and a static React rendering check. The Prisma configuration has no data source. There is no sign-in, business workflow, offline client or deployed service.
+[Phase 1 is accepted with documented deferrals](docs/phase-1-closeout.md) and supplies a development workspace, a loopback NestJS liveness check and a static React rendering check. The Prisma configuration has no data source. This public scaffold contains no sign-in, business workflow, offline client or deployed service.
 
 The Phase 2 persistence implementation is maintained in a private source package. [Its sanitized development report](docs/phase-2-development-report.md) records verified scope and outstanding acceptance gates.
 
 The Phase 3 identity/API/audit backend and generated API contract are also maintained privately. [The Phase 3 report](docs/phase-3-development-report.md) and [integrated verification](docs/phase-3-integrated-verification.md) record all fixes tested together, fresh-instance evidence and the final review gate. The public foundation remains independently reproducible with the checks below.
+
+The Phase 4 responsive shell and test PWA are also maintained privately. [The Phase 4 report](docs/phase-4-development-report.md) records verified browser/backend scope and remaining owner/device gates. Phase 5 is unauthorized.
 
 ## Run the checks
 

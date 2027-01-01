@@ -44,3 +44,7 @@ The owner authorized completing remaining Phase 2 work. [The cloud persistence i
 ## Integrated run disposition
 
 The [current combined verification](phase-3-integrated-verification.md) closes the previously unrun full-regression task. All cloud evidence for Phase 3 owner review is ready. It does not close the target Windows, independent recovery or owner-acceptance gates, and does not authorize Phase 4.
+
+## Phase 4 scope and remaining gates
+
+The owner separately authorized Phase 4 isolated development. [Verified shell/PWA evidence](phase-4-development-report.md) does not establish production readiness, actual device installation, independent recovery or owner design acceptance. #54 and earlier #23/#25/#33/#43 remain open. Stop before Phase 5.
