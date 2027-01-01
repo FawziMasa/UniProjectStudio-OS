@@ -55,3 +55,7 @@ These checks were executed separately from repository CI. CI does not reproduce 
 ## Current Phase 4 evidence
 
 Fresh private runtime `743e901` passed 69 backend/security, 35 database, 8 shell contract and 136 browser test cases (19 scoped skips), with migration/recovery/non-root HTTPS restart and zero known dependency vulnerabilities. [The report](phase-4-development-report.md) details the scope and caveats. Public scaffold CI is separate; #54 and earlier owner/target gates remain open.
+
+## Current Phase 5 evidence
+
+Fresh private runtime `f2698c5` passed 69 backend/security, 39 operational, 35 database, 8 contract and 231 browser cases (19 scoped skips), migration/recovery/HTTPS restart and locked install/audit/build. Core line/branch coverage: 99.89%/93.18%. [Scope and limits](phase-5-development-report.md). Public scaffold CI is separate. Policy/final gates #55/#60/#65 and earlier owner/target gates stay open.

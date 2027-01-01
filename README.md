@@ -6,7 +6,9 @@ The Phase 2 persistence implementation is maintained in a private source package
 
 The Phase 3 identity/API/audit backend and generated API contract are also maintained privately. [The Phase 3 report](docs/phase-3-development-report.md) and [integrated verification](docs/phase-3-integrated-verification.md) record all fixes tested together, fresh-instance evidence and the final review gate. The public foundation remains independently reproducible with the checks below.
 
-The Phase 4 responsive shell and test PWA are also maintained privately. [The Phase 4 report](docs/phase-4-development-report.md) records verified browser/backend scope and remaining owner/device gates. Phase 5 is unauthorized.
+The Phase 4 responsive shell and test PWA are also maintained privately. [The Phase 4 report](docs/phase-4-development-report.md) records verified browser/backend scope and remaining owner/device gates. Phase 5 was subsequently authorized for isolated private development.
+
+The [Phase 5 operational report](docs/phase-5-development-report.md) records actual private Customers/Orders/Tasks/Calendar implementation, verification and pending policy/owner/target gates. Phase 6 remains unauthorized.
 
 ## Run the checks
 

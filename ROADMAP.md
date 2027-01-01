@@ -9,7 +9,7 @@ UPS-MEB-001 r1.0 defines 135 work packages across 12 stages. This public index p
 | 2 | P2-M01 … P2-M10 | 10 | Cloud persistence work verified. Target setup and final acceptance remain open. |
 | 3 | P3-M01 … P3-M10 | 10 | Cloud identity/API/audit verified; final owner/target acceptance remains open. |
 | 4 | P4-M01 … P4-M11 | 11 | Cloud shell/PWA verified; owner design and physical-device acceptance remain open. |
-| 5 | P5-M01 … P5-M11 | 11 | Integrated foundations and reviewed rules |
+| 5 | P5-M01 … P5-M11 | 11 | Cloud operations verified; pending policy and final owner/target acceptance remain open. |
 | 6 | P6-M01 … P6-M12 | 12 | Operational dependencies and jointly approved parameters |
 | 7 | P7-M01 … P7-M10 | 10 | Storage survey, service and data contracts |
 | 8 | P8-M01 … P8-M09 | 9 | Reconciled source data and approved definitions |
@@ -44,7 +44,7 @@ Independent cloud checks can proceed alongside the private survey. Host-dependen
 - [P1-M19 · Prepare CI and recovery procedures](https://github.com/FawziMasa/UniProjectStudio-OS/issues/21)
 - [P1-M20 · Review Phase 1 acceptance evidence](https://github.com/FawziMasa/UniProjectStudio-OS/issues/22)
 
-Phase 1 closes under [the owner acceptance record](docs/phase-1-closeout.md). The 135-ticket lifecycle remains the planning reference. [Environmental carryover #23](https://github.com/FawziMasa/UniProjectStudio-OS/issues/23) blocks dependent work. Phase 2 and Phase 3 now have owner implementation authorization for isolated development. Phase 4 was subsequently authorized below. Phases 5–11 retain separate authorization gates.
+Phase 1 closes under [the owner acceptance record](docs/phase-1-closeout.md). The 135-ticket lifecycle remains the planning reference. [Environmental carryover #23](https://github.com/FawziMasa/UniProjectStudio-OS/issues/23) blocks dependent work. Phase 2 and Phase 3 now have owner implementation authorization for isolated development. Phase 4 was subsequently authorized below. Phase 5 was subsequently authorized below; phases 6–11 retain separate authorization gates.
 
 ## Phase 2 · cloud development recorded
 
@@ -73,4 +73,8 @@ Phase 4 was subsequently authorized below. Intended-host and earlier acceptance 
 
 ## Phase 4 · cloud engineering verified
 
-[Implementation, verification and all eleven ticket mappings](docs/phase-4-development-report.md). P4-M01–10 (#44–53) have verified private implementation evidence; #54 retains final owner design/device acceptance. Earlier target/recovery gates remain open. Stop before Phase 5.
+[Implementation, verification and all eleven ticket mappings](docs/phase-4-development-report.md). P4-M01–10 (#44–53) have verified private implementation evidence; #54 retains final owner design/device acceptance. Earlier target/recovery gates remain open. Phase 5 was subsequently authorized below.
+
+## Phase 5 · cloud operations verified
+
+[All eleven tickets, evidence and remaining gates](docs/phase-5-development-report.md). Eight isolated engineering work packages are verified; #55/#60 retain pending business-policy decisions and #65 retains final owner/target acceptance. Earlier readiness and owner gates remain open. Stop before Phase 6.

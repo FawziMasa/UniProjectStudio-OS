@@ -91,3 +91,10 @@ No application release or deployment is recorded. Phase 1 foundation acceptance 
 - Implemented the private responsive React shell, identity/settings screens, four sample layouts, table/form/command patterns and guarded preferences. Added a test HTTPS PWA with public-shell-only caching and versioned local metadata.
 - Fixed mobile scroll containment/search labeling, setting-save/loading races, explicit empty profile JSON and exact secure WebSocket CSP compatibility.
 - Recorded fresh cross-engine browser/accessibility and complete backend/database/recovery/restart evidence. Kept owner design/physical-device and earlier target/recovery gates open. Stop before Phase 5.
+
+## Phase 5 · private operational development
+
+- Implemented actual customer/order/task/calendar APIs and responsive quick/full-page forms, table/board views, saved views and authenticated search in private source. Managed all eleven tickets (#55–65).
+- Added atomic operation receipts, annual-reference/state/child concurrency guards, exact prices/date-only contracts, metadata audit/events and safe late-response handling. Preserved linked financial records and later-phase boundaries.
+- Fresh verification passed 69 backend/security, 39 operational, 35 database, 8 contract and 231 browser cases (19 scoped skips), with migration/recovery/non-root HTTPS restart. Core operational line/branch coverage: 99.89%/93.18%.
+- Left both owner-unapproved numeric policies unset. #55/#60/#65 and earlier target/recovery/device/owner gates remain open. Private delivery and sanitized public evidence preserve the original MIT license and public visibility. No Phase 6 or production implementation.

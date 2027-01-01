@@ -1,6 +1,6 @@
 # Project status
 
-**Phase 1 accepted with deferrals. Phase 2 persistence, Phase 3 identity/API/audit and Phase 4 responsive shell cloud engineering are implemented and verified. Intended-target and final owner/design acceptance remain open.**
+**Phase 1 accepted with deferrals. Phases 2–5 have verified cloud engineering for persistence, identity/API/audit, the responsive shell and operational workspaces. Intended-target, pending business policy and final owner/design acceptance remain open.**
 
 The engineering reference is UPS-MEB-001 revision 1.0 with Architecture Baseline v1.3. It supersedes the initial missing-document status in [issue #1](https://github.com/FawziMasa/UniProjectStudio-OS/issues/1). The complete internal reference remains outside Git. The owner confirmed joint MIT publication clearance limited to the Phase 1 scaffolds. No wider rights or release approval is inferred.
 
@@ -13,7 +13,7 @@ The engineering reference is UPS-MEB-001 revision 1.0 with Architecture Baseline
 
 ## Carryover and phase boundary
 
-The owner accepted the delivered foundation and the disclosed deferrals. See the [closeout record](docs/phase-1-closeout.md). P1-M05–08 closed as unrun deferrals; subsequent partial evidence is tracked in [follow-up #23](https://github.com/FawziMasa/UniProjectStudio-OS/issues/23), together with target tool validation, final isolation selection and recovery evidence. Acceptance does not establish environmental readiness. Business, compliance and later publication decisions remain private and unresolved where applicable. The owner now authorizes all remaining Phase 2 work. Cloud persistence results are recorded below; Phase 3 was subsequently authorized below; phases 5–11 remain unauthorized.
+The owner accepted the delivered foundation and the disclosed deferrals. See the [closeout record](docs/phase-1-closeout.md). P1-M05–08 closed as unrun deferrals; subsequent partial evidence is tracked in [follow-up #23](https://github.com/FawziMasa/UniProjectStudio-OS/issues/23), together with target tool validation, final isolation selection and recovery evidence. Acceptance does not establish environmental readiness. Business, compliance and later publication decisions remain private and unresolved where applicable. The owner now authorizes all remaining Phase 2 work. Cloud persistence results are recorded below; Phase 3 was subsequently authorized below; phases 6–11 remain unauthorized.
 
 ## Phase 2 · current step
 
@@ -37,6 +37,12 @@ P3-M01–09 have implemented cloud evidence; #43 retains final owner review. Det
 
 ## Phase 4 · cloud engineering verified
 
-[The sanitized report](docs/phase-4-development-report.md) maps all eleven tickets in milestone 4. The private responsive shell and test PWA extend the guarded API, with twelve routes, identity/settings, personal layouts/views, keyboard navigation, preview forms/tables and local metadata foundations. Fresh full verification passed 69 backend/security, 35 database, 8 contract and 136 browser test cases (19 scoped skips), plus migration/recovery/restart. No Phase 5 implementation was started.
+[The sanitized report](docs/phase-4-development-report.md) maps all eleven tickets in milestone 4. The private responsive shell and test PWA extend the guarded API, with twelve routes, identity/settings, personal layouts/views, keyboard navigation, preview forms/tables and local metadata foundations. Fresh full verification passed 69 backend/security, 35 database, 8 contract and 136 browser test cases (19 scoped skips), plus migration/recovery/restart. At Phase 4 closeout, Phase 5 implementation had not started.
 
-P4-M01–10 have verified implementation evidence. #54 remains open for owner design and actual-device acceptance. Existing #23/#25/#33/#43 gates remain open. The complete internal reference, source and raw evidence stay private under the existing publication boundary; public main contains only sanitized records. Stop before Phase 5.
+P4-M01–10 have verified implementation evidence. #54 remains open for owner design and actual-device acceptance. Existing #23/#25/#33/#43 gates remain open. The complete internal reference, source and raw evidence stay private under the existing publication boundary; public main contains only sanitized records. Phase 5 was subsequently authorized below.
+
+## Phase 5 · cloud operational engineering verified
+
+[The sanitized report](docs/phase-5-development-report.md) maps eleven tickets in milestone 5. Actual private customer/order/task/calendar services and screens passed a fresh run: 69 backend/security, 39 operational, 35 database, 8 shell contract checks and 231 browser cases (19 scoped skips), plus migration/recovery/non-root HTTPS restart. Measured Phase 5 core line/branch coverage is 99.89%/93.18%.
+
+Eight work packages have verified isolated engineering evidence. #55/#60 keep unapproved policy acceptance open; the owner explicitly left both settings unset. #65 retains final operational/owner/target acceptance. Earlier #23/#25/#33/#43/#54 remain open. Private source/history and the review packet stay outside public GitHub. No production/Windows change occurred. Stop before Phase 6.

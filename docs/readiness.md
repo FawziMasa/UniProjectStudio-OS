@@ -48,3 +48,7 @@ The [current combined verification](phase-3-integrated-verification.md) closes t
 ## Phase 4 scope and remaining gates
 
 The owner separately authorized Phase 4 isolated development. [Verified shell/PWA evidence](phase-4-development-report.md) does not establish production readiness, actual device installation, independent recovery or owner design acceptance. #54 and earlier #23/#25/#33/#43 remain open. Stop before Phase 5.
+
+## Phase 5 scope and remaining gates
+
+The owner separately authorized isolated Phase 5 implementation. [Operational evidence](phase-5-development-report.md) is ready for review. Both unapproved business policies remain unset in #55/#60; #65 retains final acceptance. Earlier #23/#25/#33/#43/#54 host/recovery/connectivity/device/owner gates remain open. No intended-host readiness or production approval is inferred. Stop before Phase 6.
